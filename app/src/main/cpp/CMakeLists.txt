@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.22)
+project(karaoke CXX)
+set(CMAKE_CXX_STANDARD 17)
+find_package(oboe REQUIRED CONFIG)
+add_library(karaoke SHARED native.cpp)
+target_compile_options(karaoke PRIVATE -O3 -ffast-math -fno-finite-math-only)
+target_link_options(karaoke PRIVATE -Wl,-z,max-page-size=16384)
+target_link_libraries(karaoke oboe::oboe log)
