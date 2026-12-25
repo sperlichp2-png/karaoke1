@@ -32,7 +32,7 @@ with sync_playwright() as p:
     say('share','https://youtu.be/ccccccccccc?si=x');ok(last('player')[1]=='ccccccccccc','sdílení z YouTube');say('yt',json.dumps({'ok':1,'n':'Moje <b>video</b>'}));ok(g.inner_text('#scr .hd b')=='Moje <b>video</b>','název z YouTube je jen text')
     say('yt',json.dumps({'e':100}));ok('už na YouTube není' in g.inner_text('.vid'),'smazané video');say('back')
     g.reload();g.wait_for_timeout(300);ok(g.evaluate('st.my.length')==1 and g.evaluate("st.vid['Ivan Mládek a Banjo Band|Jožin z bažin']")=='abcdefghijk','po restartu vše zůstává');ok(not g.err,'bez chyb '+str(g.err))
-    g.screenshot(path=O/'0c-domu-po.png')
+    g.evaluate('st.q=[];stranka("dom")');g.wait_for_timeout(300);g.screenshot(path=O/'0c-domu-po.png')
     g=page(usb='false');ok(not [x for x in calls() if x[0]=='start'],'bez karty se mikrofon nepouští');g.click('nav >> text=Mikrofony');ok('není připojená' in g.inner_text('main'),'hláška o kartě');ok(not g.err,'bez chyb')
     g=page(915,412);g.evaluate("zpivej(song('Wohnout|Svaz českých bohémů'))");say('yt',json.dumps({'ok':1,'n':'x'}));g.wait_for_timeout(200);r=last('player')[2:];ok(r[2]>560 and r[3]>400,f'na šířku je video velké {r}');g.screenshot(path=O/'9-nasirku.png');fit('na šířku')
     g=page(360,640);g.evaluate("zpivej(song('Wohnout|Svaz českých bohémů'))");fit('malý telefon');say('back');g.click('nav >> text=Mikrofony');fit('malý telefon, mikrofony');ok(not g.err,'bez chyb '+str(g.err))
