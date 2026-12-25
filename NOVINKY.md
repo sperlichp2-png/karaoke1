@@ -1,1 +1,3 @@
-Nový vzhled podle PvS Cinema: úvodní obrazovka s velkým obrazem, naposledy zpívanými, oblíbenými a obrázkovými skupinami, náhledy videí z YouTube, přetáčení písničky, nové logo a ikona.
+Trvalý podpis: další verze se nainstalují přes tuhle a oblíbené i vybraná videa zůstanou. Verze 1.0.6 a starší je potřeba před instalací naposledy odinstalovat.
+
+Nový vzhled podle PvS Cinema.

@@ -15,7 +15,7 @@ Domácí karaoke do Androidu: mikrofony → USB zvuková karta (Behringer UMC202
 - Testy: `g++ -std=c++17 -O2 test/unit.cpp -o /tmp/unit && /tmp/unit`, `node test/katalog.js`, `python3 test/ui.py`
 
 ## Sestavení a podpis
-APK sestaví GitHub Actions po každé změně větve `main` a dá ho do **Releases**. Bez vlastního klíče je podpis pokaždé jiný a před novou verzí je nutné starou odinstalovat. Trvalý klíč patří do tajných nastavení repozitáře jako `KLIC_BASE64` a `KLIC_HESLO` (alias `studio`).
+APK sestaví GitHub Actions po každé změně větve `main`. Bez klíče v tajných nastaveních (`KLIC_BASE64`, `KLIC_HESLO`, alias `studio`) vyjde jen předběžná verze a trvalým klíčem ji podepíše a zveřejní `tools/podepsat.sh`. Klíč do repozitáře nepatří.
 
 ## Licence
 Kód je pod GPL v3 (soubor LICENSE), navazuje na Aparátové studio. Knihovna [Oboe](https://github.com/google/oboe) (Apache 2.0), písmo [Archivo](https://github.com/Omnibus-Type/Archivo) (OFL).

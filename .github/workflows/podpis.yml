@@ -1,0 +1,17 @@
+name: Zveřejnit podepsanou verzi
+# Větev vydani obsahuje jen podepsaný soubor a číslo verze, posílá ji tools/podepsat.sh. Zveřejní se jen soubor s trvalým podpisem.
+on: { push: { branches: [vydani] } }
+permissions: { contents: write }
+jobs:
+  vydat:
+    runs-on: ubuntu-latest
+    env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', OTISK: 5cf8afa9e257f74d50ef3e6527407362f36a5c900acd14cab28f1e802511515e }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          V=$(tr -cd 'v0-9.' < verze.txt); B=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          $B/apksigner verify --min-sdk-version 29 --print-certs pvs-karaoke.apk | tee c.txt; grep -q "$OTISK" c.txt
+          $B/zipalign -c 4 pvs-karaoke.apk; $B/aapt2 dump badging pvs-karaoke.apk | grep -q "name='cz.sperlich.karaoke'.*versionName='${V#v}'"
+          gh release upload "$V" pvs-karaoke.apk --clobber
+          gh release edit "$V" --title "PvS Karaoke ${V#v}" --prerelease=false --latest
+          gh release delete-asset "$V" k-podpisu.apk --yes || true
