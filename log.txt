@@ -1,0 +1,74 @@
+12-25 08:54:20.096   520   550 I ActivityManager: Start proc 2564:com.android.chrome/u0a149 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-25 08:54:20.445   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 08:54:20.445   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 08:54:20.445   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 08:54:20.688   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 08:54:20.688   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 08:54:20.688   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 08:54:20.853   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 08:54:20.853   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 08:54:20.853   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 08:54:20.986   520   550 I ActivityManager: Start proc 2810:com.google.android.webview:webview_service/u0a134 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-25 08:54:21.102   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 08:54:21.102   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 08:54:21.102   520   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 08:54:21.487   520   550 I ActivityManager: Start proc 2883:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {cz.sperlich.karaoke/org.chromium.content.app.SandboxedProcessService0:0}
+12-25 08:54:21.633  2566  2836 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-25 08:54:21.769  2566  2836 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/cz.sperlich.karaoke/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-25 08:54:21.769  2566  2836 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-25 08:54:21.770  2566  2836 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/cz.sperlich.karaoke/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-25 08:54:21.770  2566  2836 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-25 08:54:21.994  2883  2883 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-25 08:54:25.456   520   550 I ActivityManager: Start proc 3279:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-25 08:54:26.817  3279  3410 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-25 08:54:28.016  1765  2298 W earchbox:search: Long monitor contention with owner CronetInit (3520) at void il.run()(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):3) waiters=0 in iu org.chromium.net.impl.CronetUrlRequestContext.b(java.lang.String, org.chromium.net.UrlRequest$Callback, java.util.concurrent.Executor, int, java.util.Collection, boolean, boolean, boolean, boolean, int, boolean, int, org.chromium.net.RequestFinishedInfo$Listener, int, long) for 255ms
+12-25 08:54:30.230  3283  3650 W id.gms.unstable: Verification of void org.chromium.net.NetworkChangeNotifier.setAutoDetectConnectivityState(boolean) took 152.984ms (71.90 bytecodes/s) (1464B approximate peak alloc)
+12-25 08:54:38.432  2566  2566 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-25 08:54:38.435  2566  2566 I chromium: [INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://m.youtube.com/results?search_query=Karel%20Gott%20V%C4%8Delka%20M%C3%A1ja%20karaoke (0)
+12-25 08:54:38.518  2566  2566 I chromium: [INFO:CONSOLE(1)] "The key "" is not recognized and ignored.", source: https://m.youtube.com/results?search_query=Karel%20Gott%20V%C4%8Delka%20M%C3%A1ja%20karaoke (1)
+12-25 08:54:41.968  2566  2566 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-25 08:54:48.577  2566  2566 I chromium: [INFO:CONSOLE(0)] "The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source: https://m.youtube.com/results?search_query=Karel+Gott+V%C4%8Delka+M%C3%A1ja+karaoke (0)
+12-25 08:54:53.376  2566  2566 I chromium: [INFO:CONSOLE(1)] "Failed to create WebGPU Context Provider", source:  (1)
+12-25 08:54:56.737  2566  2566 I chromium: [INFO:CONSOLE(0)] "The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source: https://m.youtube.com/results?search_query=Karel+Gott+V%C4%8Delka+M%C3%A1ja+karaoke (0)
+12-25 08:54:59.331  2883  3084 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-25 08:54:59.332  2883  3084 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-25 08:55:00.458  2566  2566 I chromium: [INFO:CONSOLE(148)] "Unrecognized feature: 'web-share'.", source: https://www.youtube.com/s/player/e03ac44d/www-widgetapi.vflset/www-widgetapi.js (148)
+12-25 08:55:00.659  2566  2566 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-25 08:55:03.107  2566  2566 I chromium: [INFO:CONSOLE(101)] "yt chyba 150 uZWQyOUNtBI", source: file:///android_asset/app.js (101)
+12-25 08:55:03.237  2883  3084 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-25 08:55:03.276  2883  3084 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-25 08:55:03.593  2566  2566 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-25 08:55:03.593  2566  2566 I chromium: [INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://m.youtube.com/watch?v=uZWQyOUNtBI (0)
+12-25 08:55:03.723  2566  2566 I chromium: [INFO:CONSOLE(1)] "The key "" is not recognized and ignored.", source: https://m.youtube.com/watch?v=uZWQyOUNtBI (1)
+12-25 08:55:03.859  4430  4875 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@fab15d6
+12-25 08:55:07.093  2566  2566 I chromium: [INFO:CONSOLE(1)] "Failed to create WebGPU Context Provider", source:  (1)
+12-25 08:55:16.434  2566  2566 I chromium: [INFO:CONSOLE(148)] "Unrecognized feature: 'web-share'.", source: https://www.youtube.com/s/player/e03ac44d/www-widgetapi.vflset/www-widgetapi.js (148)
+12-25 08:55:16.645  2566  2566 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-25 08:55:19.291  2566  2566 I chromium: [INFO:CONSOLE(101)] "yt chyba 150 TSAmBKcdujY", source: file:///android_asset/app.js (101)
+12-25 08:55:19.322  2883  3084 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-25 08:55:19.323  2883  3084 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-25 08:55:19.655  2566  2566 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-25 08:55:19.656  2566  2566 I chromium: [INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://m.youtube.com/watch?v=TSAmBKcdujY (0)
+12-25 08:55:19.669  2566  2566 I chromium: [INFO:CONSOLE(1)] "The key "" is not recognized and ignored.", source: https://m.youtube.com/watch?v=TSAmBKcdujY (1)
+12-25 08:55:27.422  2566  2566 I chromium: [INFO:CONSOLE(1)] "Failed to create WebGPU Context Provider", source:  (1)
+12-25 08:55:32.273  2883  3084 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-25 08:55:32.273  2883  3084 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-25 08:55:32.638  2566  2566 I chromium: [INFO:CONSOLE(148)] "Unrecognized feature: 'web-share'.", source: https://www.youtube.com/s/player/e03ac44d/www-widgetapi.vflset/www-widgetapi.js (148)
+12-25 08:55:32.751  2566  2566 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-25 08:55:34.571  2566  2566 I chromium: [INFO:CONSOLE(101)] "yt chyba 150 M7lc1UVf-VE", source: file:///android_asset/app.js (101)
+12-25 08:55:35.247  2566  2566 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-25 08:55:35.250  2566  2566 I chromium: [INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://m.youtube.com/watch?v=M7lc1UVf-VE (0)
+12-25 08:55:35.360  2566  2566 I chromium: [INFO:CONSOLE(1)] "The key "" is not recognized and ignored.", source: https://m.youtube.com/watch?v=M7lc1UVf-VE (1)
+12-25 08:55:44.247  2566  2566 I chromium: [INFO:CONSOLE(1)] "Failed to create WebGPU Context Provider", source:  (1)
+12-25 08:55:47.975  2566  2566 I chromium: [INFO:CONSOLE(148)] "Unrecognized feature: 'web-share'.", source: https://www.youtube.com/s/player/e03ac44d/www-widgetapi.vflset/www-widgetapi.js (148)
+12-25 08:55:48.166  2566  2566 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-25 08:55:49.256  2566  2566 I chromium: [INFO:CONSOLE(101)] "yt chyba 150 GBB7iCoq3BE", source: file:///android_asset/app.js (101)
+12-25 08:55:49.624  2883  3084 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-25 08:55:49.625  2883  3084 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-25 08:55:49.881  2566  2566 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-25 08:55:49.881  2566  2566 I chromium: [INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://m.youtube.com/watch?v=GBB7iCoq3BE (0)
+12-25 08:55:49.921  2566  2566 I chromium: [INFO:CONSOLE(1)] "The key "" is not recognized and ignored.", source: https://m.youtube.com/watch?v=GBB7iCoq3BE (1)
+12-25 08:55:54.022  2566  2566 I chromium: [INFO:CONSOLE(1)] "Failed to create WebGPU Context Provider", source:  (1)
+12-25 08:56:02.226  2566  2566 I chromium: [INFO:CONSOLE(0)] "The resource https://rr5---sn-nx57ynsk.c.youtube.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source: https://m.youtube.com/watch?v=GBB7iCoq3BE&pp=0gcJCWcCo7VqN5tD (0)
+12-25 08:56:02.226  2566  2566 I chromium: [INFO:CONSOLE(0)] "The resource https://rr5---sn-nx57ynsk.googlevideo.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source: https://m.youtube.com/watch?v=GBB7iCoq3BE&pp=0gcJCWcCo7VqN5tD (0)
+12-25 08:56:02.226  2566  2566 I chromium: [INFO:CONSOLE(0)] "The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", source: https://m.youtube.com/watch?v=GBB7iCoq3BE&pp=0gcJCWcCo7VqN5tD (0)
