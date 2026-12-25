@@ -1,4 +1,4 @@
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-    <background><color android:color="#1B2AA0" /></background>
+    <background android:drawable="@drawable/ikona_pozadi" />
     <foreground android:drawable="@drawable/ikona_popredi" />
 </adaptive-icon>

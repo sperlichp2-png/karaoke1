@@ -45,9 +45,9 @@ public class MainActivity extends Activity {
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
         am = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
-        root = new FrameLayout(this); root.setBackgroundColor(0xFF0E1768); setContentView(root);
+        root = new FrameLayout(this); root.setBackgroundColor(0xFF0C1014); setContentView(root);
         if (b == null) shared = sharedText(getIntent());
-        web = new WebView(this); web.setBackgroundColor(0xFF0E1768);
+        web = new WebView(this); web.setBackgroundColor(0xFF0C1014);
         web.getSettings().setJavaScriptEnabled(true); web.getSettings().setDomStorageEnabled(true); web.getSettings().setTextZoom(100);
         web.addJavascriptInterface(new Most(), "N");
         web.setWebViewClient(new WebViewClient() { @Override public boolean shouldOverrideUrlLoading(WebView w, WebResourceRequest q) { return true; } });

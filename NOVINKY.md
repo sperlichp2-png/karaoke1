@@ -1,1 +1,1 @@
-První verze: katalog přes 3 200 písniček, video z YouTube, dva mikrofony přes Behringer UMC202HD, dozvuk, ozvěna, efekty hlasu, fronta zpěváků a body.
+Nový vzhled podle PvS Cinema: úvodní obrazovka s velkým obrazem, naposledy zpívanými, oblíbenými a obrázkovými skupinami, náhledy videí z YouTube, přetáčení písničky, nové logo a ikona.
